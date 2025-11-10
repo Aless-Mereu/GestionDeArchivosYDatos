@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<usuarios>
+    <usuario>
+        <id>0</id>
+        <idPerfil>1</idPerfil>
+        <mail>borja@gmail.com</mail>
+        <nombre>Borja</nombre>
+        <telefono>123</telefono>
+    </usuario>
+    <usuario>
+        <id>0</id>
+        <idPerfil>2</idPerfil>
+        <mail>juan@gmail.com</mail>
+        <nombre>Juan</nombre>
+        <telefono>123</telefono>
+    </usuario>
+    <usuario>
+        <id>0</id>
+        <idPerfil>1</idPerfil>
+        <mail>borjam@gmail.com</mail>
+        <nombre>BorjaM</nombre>
+        <telefono>123</telefono>
+    </usuario>
+    <usuario>
+        <id>0</id>
+        <idPerfil>3</idPerfil>
+        <mail>alessandro@gmail.com</mail>
+        <nombre>Alessandro</nombre>
+        <telefono>123445</telefono>
+    </usuario>
+    <usuario>
+        <id>0</id>
+        <idPerfil>3</idPerfil>
+        <mail>mariano@gmail.com</mail>
+        <nombre>Mariano</nombre>
+        <telefono>98342</telefono>
+    </usuario>
+    <usuario>
+        <id>0</id>
+        <idPerfil>1</idPerfil>
+        <mail>maria.garcia@email.com</mail>
+        <nombre>María García</nombre>
+        <telefono>654321987</telefono>
+    </usuario>
+    <usuario>
+        <id>0</id>
+        <idPerfil>2</idPerfil>
+        <mail>carlos.rodriguez@email.com</mail>
+        <nombre>Carlos Rodríguez</nombre>
+        <telefono>612345678</telefono>
+    </usuario>
+    <usuario>
+        <id>0</id>
+        <idPerfil>1</idPerfil>
+        <mail>ana.martinez@email.com</mail>
+        <nombre>Ana Martínez</nombre>
+        <telefono>698765432</telefono>
+    </usuario>
+    <usuario>
+        <id>0</id>
+        <idPerfil>3</idPerfil>
+        <mail>pedro.lopez@email.com</mail>
+        <nombre>Pedro López</nombre>
+        <telefono>645987321</telefono>
+    </usuario>
+    <usuario>
+        <id>0</id>
+        <idPerfil>2</idPerfil>
+        <mail>laura.fernandez@email.com</mail>
+        <nombre>Laura Fernández</nombre>
+        <telefono>677889900</telefono>
+    </usuario>
+</usuarios>
